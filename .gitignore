@@ -1,0 +1,5 @@
+/public/
+/.hugo_build.lock
+/.direnv/
+/devenv.local.nix
+/devenv.local.yaml

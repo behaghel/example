@@ -1,0 +1,11 @@
+devenv:container:copy
+devenv:enterShell
+devenv:enterTest
+devenv:files
+devenv:files:cleanup
+github:setup
+site:build
+site:deploy:mele
+site:doctor
+site:rollback:mele
+site:serve
